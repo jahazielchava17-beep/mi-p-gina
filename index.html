@@ -1,0 +1,104 @@
+<html>
+    <head>
+        <title> Santillana </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <header id="inicio">
+
+            <h1> Digital House </h1>
+
+            <nav>
+    <a href="#" onclick="mostrarTarjeta('temas')">Temas</a>
+
+<a href="#" onclick="mostrarTarjeta('objetivos')">Objetivos</a>
+</nav>
+
+        </header>
+        
+        <main>
+             
+            <h2> ¿Qué es Digital House? </h2>
+            <p> Digital House es un programa educativo donde aprendemos sobre tecnología, programación y desarrollo de páginas web. </p>
+
+            <h2> ¿Qué estoy aprendiendo? </h2>
+            <p> Estoy aprendiendo a utilizar HTML para estructurar páginas web y CSS para darles diseño, colores y estilos. </p>
+        
+            <div class="contenedor"> 
+           <section class="tarjeta" id="temas">
+    <h2> Temas que estoy aprendiendo </h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+<button onclick="mostrarInicio()">
+    Volver al inicio
+</button>
+
+</section>
+
+
+           <section class="tarjeta" id="objetivos">
+    <h2> Mis objetivos</h2>
+
+    <ol>
+        <li>Aprender HTML.</li>
+        <li>Dominar CSS.</li>
+        <li>Aprender JavaScript.</li>
+    </ol>
+
+<button onclick="mostrarInicio()">
+    Volver al inicio
+</button>
+
+</section>
+</div>
+
+            <img src="imagenes/computadora.jpg" alt="Computadora">
+
+            <a href="https://www.google.com" target="_blank">
+                 Aprender más sobre programación
+            </a>
+
+            <button onclick="alert('¡Hola, Jahaziel!')"> Haz click aquí </button>
+
+        </main>
+
+        <footer>
+
+            <p> Desarrollado por Jahaziel </p>
+
+        </footer>
+
+        <script>
+   function mostrarTarjeta(id) {
+    document.querySelectorAll(".tarjeta").forEach(tarjeta => {
+        tarjeta.style.display = "none";
+    });
+
+    document.getElementById(id).style.display = "block";
+
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+function mostrarInicio() {
+    document.querySelectorAll(".tarjeta").forEach(tarjeta => {
+        tarjeta.style.display = "block";
+    });
+
+    document.getElementById("inicio").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+</script>
+
+    </body>
+
+    </html>

@@ -1,0 +1,168 @@
+body {
+    background-color: #f4f4f4;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: midnightblue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: midnightblue;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+button {
+    background-color: midnightblue;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: royalblue;
+}
+
+footer {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+img {
+    display: block;
+    width: 350px;
+    max-width: 100%;
+    margin-bottom: 15px;
+}
+
+a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 10px;
+}
+
+button {
+    display: block;
+}
+
+img {
+    margin: 0 auto 15px;
+}
+
+a {
+    margin: 0 auto 10px;
+}
+
+button {
+    margin: 0 auto;
+}
+
+a {
+    color: midnightblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+margin: 0 auto;
+}
+
+.tarjeta {
+    flex: 1;
+    min-width: 250px;
+    transition: transform 0.3s;
+    text-align: left;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+nav a {
+    color: white;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tarjeta {
+    animation: aparecer 0.5s ease;
+}
+
+@media (max-width: 600px) {
+    .contenedor {
+        flex-direction: column;
+    }
+
+    .tarjeta {
+        margin: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    header {
+        padding: 15px;
+    }
+}
