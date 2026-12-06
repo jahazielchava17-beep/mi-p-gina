@@ -164,5 +164,23 @@ nav a {
 
     header {
         padding: 15px;
+         .tarjeta {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        margin: 10px 0;
+    }
+
+    .tarjeta {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        margin: 10px 0;
+    }
+
+    .contenedor {
+        width: 100%;
+        box-sizing: border-box;
+    }
     }
 }
