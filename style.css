@@ -184,3 +184,20 @@ nav a {
     }
     }
 }
+
+@media (max-width: 600px) {
+    body {
+        font-size: 18px;
+    }
+
+    .contenedor {
+        display: block;
+        width: 100%;
+        max-width: none;
+    }
+
+    .tarjeta {
+        width: 100%;
+        margin: 12px 0;
+    }
+}
